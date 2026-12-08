@@ -183,7 +183,7 @@ return h+sec('Data (JSON)',`<textarea id="adj" rows="6" style="width:100%;backgr
 function admAsk(){const has=localStorage.getItem('jc_adm');modal('<h2>'+(has?'PIN admin':'Buat PIN admin')+'</h2><input id="admp" type="password" inputmode="numeric" maxlength="12" placeholder="PIN" style="width:100%;margin:8px 0"><button class="b w" data-a="admgo">OK</button><button class="b w" data-a="x">Batal</button>',1)}
 const admShow=()=>{admOpen=1;$('#adm').className='on';$('#adm').innerHTML=admUI()};
 {let tp=0,tt0=0;document.querySelector('header .t').addEventListener('click',()=>{const n=Date.now();tp=n-tt0<2500?tp+1:1;tt0=n;if(tp>=5){tp=0;admOn?admShow():admAsk()}})}
-const FBC=null;
+const FBC={"apiKey": "AIzaSyD0OXyrBOxPtcGvYOM7srcGYzEKoS2Psik", "authDomain": "juragan-cukur-cac10.firebaseapp.com", "projectId": "juragan-cukur-cac10", "storageBucket": "juragan-cukur-cac10.firebasestorage.app", "messagingSenderId": "4888868251", "appId": "1:4888868251:web:4178dc6edac7ef17171d3e", "measurementId": "G-9QT1WS1020"};
 let FBd=null,ADM2=null,CFG={},lcs=0,lcf=0,giftShown=0;
 const GX=k=>CFG[k]!=null&&isFinite(CFG[k])&&CFG[k]>=0?+CFG[k]:1;
 const hist=(t,x)=>{S.hl.unshift({d:S.day,t,x:String(x).slice(0,140),m:Math.round(S.money)});S.hl.length=Math.min(S.hl.length,60)};
