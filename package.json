@@ -1,1 +1,9 @@
-
+{
+  "name": "juragan-cukur",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Juragan Cukur - game web + webhook top-up Saweria",
+  "dependencies": {
+    "firebase-admin": "^13.0.0"
+  }
+}
