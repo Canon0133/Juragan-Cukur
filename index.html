@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="id"><head><meta charset="utf-8">
+<html lang="id"><head><meta charset="utf-8"><script>try{var _t=localStorage.getItem("jc_th");if(_t==="light"||_t==="dark")document.documentElement.setAttribute("data-th",_t)}catch(e){}</script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#17233a">
 <title>Juragan Cukur</title>
@@ -24,8 +24,8 @@ header{padding:14px 16px;background:#172333;color:#fff;padding-top:calc(14px + e
 .b{border:1px solid #ffffff12;border-radius:11px;padding:10px 13px;font:800 14px Nunito,sans-serif;background:#30445c;color:#fff;box-shadow:0 3px 0 #0a111b;cursor:pointer}
 .b.r{background:#a94a43}.b.g{background:#287b61}.b.w{width:100%;padding:13px;margin-bottom:10px;font-size:16px}.b[disabled]{opacity:.35}.b:active{transform:translateY(1px);box-shadow:none}
 .b.s{padding:6px 8px;font-size:12px}
-.fc{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px}
-.rw2{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+.fc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}.fc .b{padding:8px 2px;font-size:12px;min-width:0;text-align:center;overflow-wrap:anywhere}
+.rw2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px;margin-top:8px}
 nav{display:flex;background:#172333;border-top:1px solid #344458;padding-bottom:env(safe-area-inset-bottom,0px);position:sticky;bottom:0;z-index:5}
 nav button{flex:1;border:0;background:0;padding:8px 1px;font:800 10px Nunito,sans-serif;color:#9eacbd;position:relative;min-width:0}
 nav button.on{color:#f0b85e;background:#ffffff08}nav b{display:block;font-size:19px}
@@ -54,11 +54,43 @@ nav button{font-size:9.5px!important;padding:8px 0!important}nav b{font-size:18p
 .ag{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
 #admfab{display:none;position:fixed;right:12px;bottom:calc(70px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:2px solid #f2c14e;background:#16213a;color:#fff;font-size:20px;z-index:15}#admfab.on{display:block}
 #m input{background:#101a27;color:#edf2f7;border:1px solid #3a4a60;border-radius:8px;padding:8px;font:inherit}
+
+/* ===== Header rapi ===== */
+header{padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top,0px))}
+.hr{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:3px 0;min-width:0}
+.hr .t{font-size:clamp(16px,5.2vw,20px);line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1}
+.hb{display:flex;gap:5px;flex-shrink:0}
+header .sp{margin:0;height:30px;min-width:32px;padding:0 8px;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:13px;line-height:1}
+#lv{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:12px;opacity:.85}
+header .xb{margin:6px 0}
+header>.rw b{font-size:clamp(15px,4.6vw,18px);white-space:nowrap}
+#v{overflow-x:hidden}.c{min-width:0}
+#t{max-width:88vw;text-align:center;white-space:normal;overflow-wrap:anywhere}
+/* ===== Mode terang ===== */
+html[data-th=light]{--bg:#eef2f7;--ink:#16202e;--red:#c98a2b;--blue:#4f78b3;--card:#ffffff;--ln:#d3dbe7;--muted:#5d6d82}
+html[data-th=light],html[data-th=light] body{background:radial-gradient(circle at 50% -20%,#ffffff 0,#e7edf5 55%);color:var(--ink)}
+html[data-th=light] header{background:#fff;color:#16202e;border-bottom:1px solid #d3dbe7;box-shadow:0 6px 20px #1e2a3a14}
+html[data-th=light] .sp{background:#eef2f8;color:#16202e;border-color:#c3cedd}
+html[data-th=light] .xb{background:#16202e1a}
+html[data-th=light] .c{background:linear-gradient(145deg,#fff,#f4f7fb);box-shadow:0 6px 18px #1e2a3a14}
+html[data-th=light] .b{background:#e5ecf6;color:#16202e;border-color:#c3cedd;box-shadow:0 3px 0 #c5d0df}
+html[data-th=light] .b.r{background:#c0504a;color:#fff}html[data-th=light] .b.g{background:#2f8a6b;color:#fff;box-shadow:0 3px 0 #1f6a50}
+html[data-th=light] .bar,html[data-th=light] .pg{background:#d7deea}
+html[data-th=light] nav{background:#fff;border-top:1px solid #d3dbe7}
+html[data-th=light] nav button{color:#5d6d82}html[data-th=light] nav button.on{color:#a9650f;background:#16202e0d}
+html[data-th=light] input,html[data-th=light] select,html[data-th=light] textarea,html[data-th=light] input[type=number],html[data-th=light] #v input:not([type]),html[data-th=light] #m input,html[data-th=light] #adm select{color-scheme:light;background:#fff!important;color:#16202e!important;border:1px solid #b8c4d6!important}
+html[data-th=light] #m{background:#e8eef7e6}
+html[data-th=light] .mc{background:#fff;border-color:#c9d3e1;box-shadow:0 24px 70px #1e2a3a2e}
+html[data-th=light] #adm{background:#f1f5fbfa}
+html[data-th=light] .bn{background:#f2c14e2e;border-color:#d4a23c88}
+html[data-th=light] .jr{color:#fff}
+html[data-th=light] #admfab{background:#fff;color:#16202e}
 </style></head><body>
 <div id="pole"></div>
 <noscript><div style="padding:20px;color:#fff;text-align:center">Aktifkan JavaScript di browser untuk main Juragan Cukur.</div></noscript>
 <header>
-<div class="rw"><span class="t">💈 Juragan Cukur</span><span><span id="lv"></span><button class="sp" data-a="spd" id="sp">▶ 1x</button><button class="sp" data-a="dia" id="dm">💎 0</button><button class="sp" data-a="onl">🌐</button></span></div><div class="mu" style="color:#b9c6d5;font-size:11px">BARBERSHOP MANAGEMENT SIMULATOR</div>
+<div class="hr"><span class="t">💈 Juragan Cukur</span><span class="hb"><button class="sp" data-a="dia" id="dm" aria-label="Diamond">💎 0</button><button class="sp" data-a="th" id="th" aria-label="Ganti tema">☀️</button><button class="sp" data-a="onl" aria-label="Online">🌐</button></span></div>
+<div class="hr"><span id="lv"></span><button class="sp" data-a="spd" id="sp" aria-label="Kecepatan">▶ 1x</button></div>
 <div class="xb"><i id="xp"></i></div>
 <div class="rw"><b id="mo"></b><b id="rp"></b><b id="dy"></b></div>
 </header>
@@ -109,7 +141,7 @@ const mkCh=()=>({f:[1,1,1,1],c:null,t:0});
 let S,tab='k',busy=0,cur=null,on=0,dead=0;
 try{S=JSON.parse(localStorage.getItem('jc1'))}catch(e){}
 const fresh=!S;
-S=S||{day:1,tt:0,money:500000,rep:5,xp:0,lv:1,cash:0,inc:0,ch:[mkCh()],q:[],ev:20,ar:3,ads:{d:0,m:1},biz:[0,0,0],neg:0,minB:0,log:['Selamat datang! Kursi pertama siap, tunggu pelanggan.'],bill:null,staff:[],difficulty:'Normal',diffArrival:1,diffCost:1,noExtortion:false};
+S=S||{day:1,tt:0,money:500000,rep:5,xp:0,lv:1,cash:0,inc:0,ch:[mkCh()],q:[],ev:120,ar:3,ads:{d:0,m:1},biz:[0,0,0],neg:0,minB:0,log:['Selamat datang! Kursi pertama siap, tunggu pelanggan.'],bill:null,staff:[],difficulty:'Normal',diffArrival:1,diffCost:1,noExtortion:false};
 S.staff=S.staff||[];S.prices=S.prices||{};S.difficulty=S.difficulty||'Normal';S.diffArrival=S.diffArrival||1;S.diffCost=S.diffCost||1;S.noExtortion=!!S.noExtortion;S.tot=S.tot||{served:0,earn:0,ev:0,up:0};S.per=S.per||{served:0,earn:0,ev:0,up:0};S.qd=S.qd||{};S.ach=S.ach||{};S.qs=S.qs||[0,1,2];S.rsum=S.rsum||0;S.rcnt=S.rcnt||0;if(S.auto){S.auto=0;S.staff.push({role:3,name:'Dina',salary:130000})}S.debt=S.debt||[];S.es=S.es||null;S.adm=S.adm||{};S.hl=S.hl||[];S.gc=S.gc||[];S.nm=S.nm||('Juragan'+((Math.random()*900+100)|0));S.rt=S.rt||0;S.mt=S.mt||0;S.spd=S.spd==null?1:S.spd;
 const save=()=>{try{localStorage.setItem('jc1',JSON.stringify(S))}catch(e){}};
 const say=t=>{S.log.unshift(t);S.log.length=Math.min(S.log.length,6)};
@@ -195,6 +227,9 @@ const fbErr=e=>toast('Online gagal: '+((e&&(e.code||e.message))||'cek config/rul
 let FBp=null;const fb=()=>FBp||(FBp=fbI().catch(e=>{FBp=null;throw e}));
 async function fbI(){const c=fbConf();if(!c)throw{message:'Belum ada config Firebase'};const B='https://www.gstatic.com/firebasejs/10.14.1/',[A,Au,F]=await Promise.all([import(B+'firebase-app.js'),import(B+'firebase-auth.js'),import(B+'firebase-firestore.js')]);
 const app=A.initializeApp(c),auth=Au.getAuth(app);await auth.authStateReady();if(!auth.currentUser)await Au.signInAnonymously(auth);return FBd={A,Au,F,auth,db:F.getFirestore(app)}}
+const thDraw=()=>{const l=document.documentElement.getAttribute('data-th')==='light',b=$('#th'),m=document.querySelector('meta[name=theme-color]');if(b){b.textContent=l?'🌙':'☀️';b.title=l?'Mode gelap':'Mode terang'}if(m)m.content=l?'#f4f7fb':'#17233a'},
+thSet=t=>{document.documentElement.setAttribute('data-th',t);try{localStorage.setItem('jc_th',t)}catch(e){}thDraw()};
+thDraw();
 let WL={d:0,code:'',ok:0},wUnsub=null;
 const wCode=u=>'JC-'+u.uid.slice(0,6).toUpperCase(),wShopOn=()=>!!$('#dmv'),
 wDraw=()=>{const e=$('#dm'),v=$('#dmv'),c=$('#dmc');if(e)e.textContent='💎 '+WL.d;if(v)v.textContent=WL.d;if(c)c.textContent=WL.code||'...'};
@@ -248,7 +283,7 @@ S.ch.forEach(c=>{if(c.c){c.t++;if(c.t>=dur(c)){const p=Math.round(c.c.b*mult(c)/
 for(let k=0;k<staffCount(1);k++){const f=S.ch.find(x=>!x.c);if(!f||!S.q.length)break;let b=0;S.q.forEach((x,j)=>{if(x.b>S.q[b].b)b=j});f.c=S.q.splice(b,1)[0];f.t=0;d=1}
 S.q=S.q.filter(c=>{c.w++;if(c.w>45*dfx()[7]*AX('pat',1)*GX('pat')){rep(-.5);say(c.n+' pergi, kelamaan antre');d=1;return 0}return 1});
 if(S.tt%12==0){S.day++;esDay();if((S.day-1)%30==0)say(season()[1]+' '+season()[0]+': pelanggan x'+season()[2]);if(dom()==1||dom()==24)say(phase()[1]+' '+phase()[0]+': pelanggan x'+phase()[2]);S.debt.forEach(x=>x.age++);S.debt=S.debt.filter(x=>{if(x.age>=40){say(x.n+' kabur, kasbon '+rp(x.a)+' hangus');return 0}return 1});if(staffCount(3)&&S.debt.length&&Math.random()<.5){const x=S.debt.shift();S.cash+=x.a;S.inc+=x.a;say('Kasir menagih '+x.n+' '+rp(x.a))}S.biz.forEach((o,i)=>{if(o){S.cash+=BZ[i][3];S.inc+=BZ[i][3]}});if(S.ads.d>0)S.ads.d--;if(S.day%30==1)books();d=1}
-S.ev--;if(S.ev<=0&&!busy){S.ev=rn(25,45);event()}
+S.ev--;if(S.ev<=0&&!busy){S.ev=rn(90,160);event()}
 if(S.tt%5==0){checkAch();save()}
 d&&!typing()?render():upd()}
 function upd(){$('#lv').textContent='Lv'+S.lv+' '+TT[Math.min(S.lv-1,TT.length-1)];$('#xp').style.width=S.xp/need()*100+'%';
@@ -284,6 +319,7 @@ else if(a=='hire'){const r=ROLES[i];if(!r)return;if(staffCount(i)>=3)return toas
 else if(a=='fire'){const x=S.staff[i];if(!x)return;modal('<h2>Berhentikan '+x.name+'?</h2><p>Gaji '+rp(x.salary)+'/bln tidak dibayar lagi.</p><button class="b r" data-a="fire2" data-i="'+i+'">Ya</button> <button class="b" data-a="x">Batal</button>');return}
 else if(a=='fire2'){const x=S.staff.splice(i,1)[0];if(x)say(x.name+' berhenti bekerja.');busy=0;$('#m').className=''}
 else if(a=='tagih'){const x=S.debt[i];if(!x)return;if(Math.random()<Math.max(.35,.8-x.age*.012)){S.cash+=x.a;S.inc+=x.a;S.debt.splice(i,1);toast('Tagihan berhasil +'+rp(x.a))}else{x.age+=3;toast(x.n+' ngeles 😤')}}
+else if(a=='th'){thSet(document.documentElement.getAttribute('data-th')==='light'?'dark':'light');return}
 else if(a=='dia'){admOpen=1;$('#adm').className='on';$('#adm').innerHTML=shopUI();return}
 else if(a=='dcp'){const c=WL.code||'';try{navigator.clipboard.writeText(c).then(()=>toast('ID disalin'),()=>toast('Salin manual: '+c))}catch(x){toast('Salin manual: '+c)}return}
 else if(a=='dsw'){window.open('https://saweria.co/aetherskie','_blank','noopener');return}
