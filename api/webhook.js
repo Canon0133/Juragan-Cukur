@@ -8,7 +8,7 @@ if (!getApps().length) {
   initializeApp({ credential: cert(sa) });
 }
 const db = getFirestore();
-const RATE = 100000; // Rp100.000 = 1 Diamond
+const RATE = 100; // Rp100 = 1 Diamond (Rp100.000 = 1.000 Diamond)
 
 // Verifikasi tanda tangan Saweria (wajib, biar orang lain tidak bisa kirim webhook palsu)
 function signatureOk(req, d) {
