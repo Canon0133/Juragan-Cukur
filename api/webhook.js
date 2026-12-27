@@ -67,6 +67,13 @@ module.exports = async (req, res) => {
       return 'unclaimed';
     });
 
+    // Teruskan sinyal donasi valid ke game The Dealer
+    await fetch('https://vercel.app', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(d)
+    }).catch(() => {});
+    
     return res.status(200).json({ ok: true, result });
   } catch (err) {
     console.error('Webhook error:', err);
